@@ -3,3 +3,6 @@ __pycache__/
 
 # NEVER commit your secrets! The Turso token is a password.
 .streamlit/secrets.toml
+TURSO_URL = "libsql://garden-ellaspyrison.aws-us-east-1.turso.io"
+TURSO_TOKEN = "eyJhbGciOiJFZERTQSIsInR5cCI6IkpXVCJ9.eyJhIjoicnciLCJpYXQiOjE3OTYxNDg0OTYsImlkIjoiMDFhMjMyY2EtMmUwMS03ZGNmLWFiOTgtZThkYTUyYjY5YzFiIiwia2lkIjoiNU9lbGtMQTlwQ1VKM1N0N25JNHA5MDZuYXNudDNJaTBxWl9LbHdBZ0lxMCIsInJpZCI6IjE0Y2ZhNmEzLThlYjMtNDM0Mi04ODBmLTEzOGMwMGRjYTUwZCJ9.VmHVlR8Ffcbr1RL-CrLIyOkPUoM14AyOrWhb1CuZppgD7FeIauotxLlEZidfsDlVLsmwmoIvrGFi9ec-PCDcBg"
+
